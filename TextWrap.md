@@ -3,4 +3,4 @@ content of this expression up at 20 characters.  The control will attempt to bre
 ```
 CustomFunctions.TextWrap(dataSetRow["LONG_STRING"], 20)
 ```
-![http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/wrap.png](http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/wrap.png)
+![http://innoventsolutions.github.io/images/birt-functions-lib/wrap.png](http://innoventsolutions.github.io/images/birt-functions-lib/wrap.png)

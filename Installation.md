@@ -5,14 +5,14 @@ you to pick and choose and only grab the plugins that you want.
 
 If you are familiar with using the Eclipse Update manager, then all you will need is the update URLs.
 
-For BIRT 2.5.1 the update URL is.  Full update instructions at [Install 2.5.1](http://code.google.com/p/innovent/wiki/install_251)
+For BIRT 2.5.1 and later the update URL is.  Full update instructions at [Install 2.5.1](https://github.com/innoventsolutions/innoventsolutions.github.io/wiki/install_251)
 ```
- http://svn.codespot.com/a/eclipselabs.org/birt-innovent-update/2.5.2
+ http://innoventsolutions.github.io/2.5.2
 ```
 
-For BIRT 2.3.2 the update URL is.  Full update instructions at [Install 2.3.2](http://code.google.com/p/innovent/wiki/install_232)
+For BIRT 2.3.2 the update URL is.  Full update instructions at [Install 2.3.2](https://github.com/innoventsolutions/innoventsolutions.github.io/wiki/install_232)
 ```
- http://svn.codespot.com/a/eclipselabs.org/birt-innovent-update/2.3.2
+ http://innoventsolutions.github.io/2.3.2
 ```
 
 When deploying to a ReportEngine you need to be move the plugin jar files to the

@@ -10,7 +10,7 @@ Custom aggregates support all of the grouping and filtering options that the sta
 <h3>ConcatenateUnique</h3>
 <h3>CountUnique</h3>
 </td>
-<td width='50%'><img src='http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/AggregationBuilder.png' /></td>
+<td width='50%'><img src='http://innoventsolutions.github.io/images/birt-functions-lib/AggregationBuilder.png' /></td>
 </tr><tr>
 <tr height='20px'><td></td></tr>
 <td width='50%' valign='top'>
@@ -27,7 +27,7 @@ While on a script page, the expressions will show up on the palette tab (as show
 <h3>TextWrap</h3>
 <h3>ThrowException</h3>
 </td><td width='50%'>
-<img src='http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/CustomFunctions.png' />
+<img src='http://innoventsolutions.github.io/images/birt-functions-lib/CustomFunctions.png' />
 </td>
 </tr>
 </table>

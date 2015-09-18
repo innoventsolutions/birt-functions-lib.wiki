@@ -13,4 +13,4 @@ if (params["paramDebug"].value) {
 
 Doing this will cause the following table to be inserted at the beginning of your report.
 
-![http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/DisplayParameters.png](http://svn.codespot.com/a/eclipselabs.org/birt-functions-lib/wiki/functions.attach/DisplayParameters.png)
+![http://innoventsolutions.github.io/images/birt-functions-lib/DisplayParameters.png](http://innoventsolutions.github.io/images/birt-functions-lib/DisplayParameters.png)
