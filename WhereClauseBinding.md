@@ -6,7 +6,7 @@ Arguments:
 
 1. reportContext
 1. data set (DataSetInstance)
-1. operator (String)
+1. operator (String) "IN" or "LIKE"
 1. data type (String)
 1. parameter name (String)
 
