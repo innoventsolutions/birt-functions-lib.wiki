@@ -7,8 +7,8 @@ There are two types of extensions in this project, Aggregates and Script Functio
 Aggregate functions are performed across a collection of rows.<br>
 Aggregate extensions show up in the Aggregate Builder and behave like the built-in BIRT Aggregates (e.g. Count, Sum...)<br>
 Custom aggregates support all of the grouping and filtering options that the standard aggregates support.<br>
-<h3>ConcatenateUnique</h3>
-<h3>CountUnique</h3>
+<ul><li><h4>ConcatenateUnique</h4></li></ul>
+<ul><li><h4>CountUnique</h4></li></ul>
 </td>
 <td width='50%'><img src='http://innoventsolutions.github.io/images/birt-functions-lib/AggregationBuilder.png' /></td>
 </tr><tr>
@@ -19,13 +19,15 @@ Script functions can be called anywhere that a user adds Birt Script.  This incl
 Extension functions are grouped by category, with the category showing up under BIRT Functions.  For this project the new group is named Custom Functions.<br>
 <br>
 While on a script page, the expressions will show up on the palette tab (as shown to the left).  In the expression builder, custom functions show up in the lower left panel of the expression builder.<br>
-<h3>AppendLibraryContent</h3>
-<h3>BindParameters</h3>
-<h3>BirtLogger</h3>
-<h3>DisplayParameters</h3>
-<h3>SetChartPalette</h3>
-<h3>TextWrap</h3>
-<h3>ThrowException</h3>
+<ul><li><h4>AppendLibraryContent</h4></li></ul>
+<ul><li><h4>BindParameters</h4></li></ul>
+<ul><li><h4>BirtLogger</h4></li></ul>
+<ul><li><h4>ConvertFilters</h4></li></ul>
+<ul><li><h4>DisplayParameters</h4></li></ul>
+<ul><li><h4>SetChartPalette</h4></li></ul>
+<ul><li><h4>TextWrap</h4></li></ul>
+<ul><li><h4>ThrowException</h4></li></ul>
+<ul><li><h4>WhereClauseBinding</h4></li></ul>
 </td><td width='50%'>
 <img src='http://innoventsolutions.github.io/images/birt-functions-lib/CustomFunctions.png' />
 </td>
