@@ -8,6 +8,6 @@ Arguments:
 1. data set (DataSetInstance)
 1. operator (String)
 1. data type (String)
-1. parameter names (String)
+1. parameter name (String)
 
 NOTE: the parameter name is the name of the field that is being filtered.
