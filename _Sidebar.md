@@ -8,6 +8,7 @@
     * [AppendLibraryContent](AppendLibraryContent)
     * [BindParameters](BindParameters)
     * [BirtLogger](BirtLogger)
+    * [Coalesce](Coalesce)
     * [ConvertFilters](ConvertFilters)
     * [DisplayParameters](DisplayParameters)
     * [SetChartPalette](SetChartPalette)
