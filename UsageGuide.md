@@ -22,6 +22,7 @@ While on a script page, the expressions will show up on the palette tab (as show
 <ul><li><h4>AppendLibraryContent</h4></li></ul>
 <ul><li><h4>BindParameters</h4></li></ul>
 <ul><li><h4>BirtLogger</h4></li></ul>
+<ul><li><h4>Coalesce</h4></li></ul>
 <ul><li><h4>ConvertFilters</h4></li></ul>
 <ul><li><h4>DisplayParameters</h4></li></ul>
 <ul><li><h4>SetChartPalette</h4></li></ul>
