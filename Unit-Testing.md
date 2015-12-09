@@ -26,7 +26,7 @@ BindParametersTest cannot use Mockito so instead it starts up a BIRT engine, run
 
 1. Export birt.controls.lib as a deployable plug-in to a directory of your choice.
 
-1. In Run or Debug configurations, add a new JUnit test and make the test class innovent.birt.controls.test.EventHandlerTest.  
+1. In Run or Debug configurations, add a new JUnit test and make the test class innovent.birt.text.BindParametersTest.  
 
 2. In the classpath tab click on User Entries and Add External JAR.
 
