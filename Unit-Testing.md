@@ -34,6 +34,9 @@ In order for this to work you will need to give each of them the proper classpat
 
 1. Add the plug-in jar you created in step 1.
 
-1. From the 4.5.0 BIRT runtime library, add org.eclipse.birt.runtime_4.5.0.jar, org.w3c.css.sac_1.3.1.v200903091627.jar, flute.jar, derby.jar, and all org.apache.batik.*.jar.
+1. From the 4.5.0 BIRT runtime library, add org.eclipse.birt.runtime_4.5.0.jar, org.w3c.css.sac_1.3.1.v200903091627.jar,
+org.eclipse.datatools.connectivity_1.2.11.v201401230755.jar,
+flute.jar, derby.jar,
+and all org.apache.batik.*.jar.
 
 1. Click run or debug.
