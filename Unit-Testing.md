@@ -18,11 +18,11 @@ These tests use Mockito to simulate the BIRT runtime environment.
 
 The following tests cannot use Mockito so instead they start up a BIRT engine, run a test report, and then check the output.  
 
-* BindParameters
-* ConvertFilters
-* DisplayParameters
-* SetChartPalette
-* WhereClauseBinding
+* BindParametersTest
+* ConvertFiltersTest
+* DisplayParametersTest
+* SetChartPaletteTest
+* WhereClauseBindingTest
 
 In order for this to work you will need to give each of them the proper classpath.  Set up a run configuration as follows:
 
