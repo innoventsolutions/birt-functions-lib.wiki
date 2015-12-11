@@ -10,4 +10,6 @@ Arguments:
 1. data type (String)
 1. parameter name (String)
 
-NOTE: the parameter name is the name of the field that is being filtered.
+The function returns the new query text.
+
+NOTE: the parameter name must match a parameter and is also the name of the field that is being filtered.
