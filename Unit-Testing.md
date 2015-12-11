@@ -5,17 +5,11 @@ All unit tests can be found in the test-src folder in the eclipse project.
 The following unit tests can be run from within the eclipse environment with no preparation:
 
 * AppendLibraryContentTest
-
 * BirtLoggerTest
-
 * CoalesceTest
-
 * ConcatenateUniqueTest
-
 * CountUniqueTest
-
 * TextWrapTest
-
 * ThrowExeptionTest
 
 These tests use Mockito to simulate the BIRT runtime environment.
