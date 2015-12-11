@@ -22,7 +22,15 @@ These tests use Mockito to simulate the BIRT runtime environment.
 
 ## Report Engine Unit Tests
 
-BindParametersTest cannot use Mockito so instead it starts up a BIRT engine, runs a test report, and then checks the output.  In order for this to work you will need to give it the proper classpath.  Set up a run configuration as follows:
+The following tests cannot use Mockito so instead they start up a BIRT engine, run a test report, and then check the output.  
+
+* BindParameters
+* ConvertFilters
+* DisplayParameters
+* SetChartPalette
+* WhereClauseBinding
+
+In order for this to work you will need to give each of them the proper classpath.  Set up a run configuration as follows:
 
 1. Export birt.functions.lib as a deployable plug-in to a directory of your choice.
 
