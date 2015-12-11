@@ -10,6 +10,11 @@ Arguments:
 1. data type (String)
 1. parameter name (String)
 
-The function returns the new query text.
+The function returns a snippet that needs to be appended onto the end of the query text.
 
 NOTE: the parameter name must match a parameter and is also the name of the field that is being filtered.
+
+Example:
+
+this.queryText += CustomFunctions.WhereClauseBinding(reportContext, this, "LIKE", "string", "customername");
+
