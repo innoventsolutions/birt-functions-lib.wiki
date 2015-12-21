@@ -12,7 +12,7 @@ The following unit tests can be run from within the eclipse environment with no 
 * TextWrapTest
 * ThrowExeptionTest
 
-These tests use Mockito to simulate the BIRT runtime environment.
+These tests use Mockito to simulate the BIRT runtime environment.  To run one of these tests from within the eclipse environment, right-click on the java file, choose run-as and then junit test.
 
 ## Report Engine Unit Tests
 
