@@ -6,7 +6,7 @@ Unit tests for birt-functions-lib, when run in eclipse (right-click on test-src 
 java.lang.AssertionError: org.eclipse.birt.report.engine.api.UnsupportedFormatException: The output format HTML is not supported.
 ```
 
-When examining the unit test in Run Configurations it can be seen that org.eclipse.birt.report.engine.emitter.html is not included in the Plug-in Dependencies and this is probably causing the error.  However that plugin is not required by birt-functions-lib and should not be included.  Therefore the unit tests should be in a separate project and not included in birt-functions-lib.
+When examining the unit test in Run Configurations it can be seen that org.eclipse.birt.report.engine.emitter.html is not included in the Plug-in Dependencies and this is probably causing the error.  However that plugin is not required by birt-functions-lib and should not be included.  Also the tests require Mockito that that should not be included in the plugin.  Therefore the unit tests should be in a separate project and not included in birt-functions-lib.
 
 10/28/2022
 
