@@ -11,3 +11,7 @@ When examining the unit test in Run Configurations it can be seen that org.eclip
 10/28/2022
 
 I created a separate plugin for the unit tests and added as many dependencies as I could to MANIFEST.MF.  I also added the latest mockito-core, byte-buddy, and objenesis to the runtime classpath.  This still failed when the unit tests were run as plain JUnit Tests from the run menu, but then I got the idea from this [stack-overflow question](https://stackoverflow.com/questions/44662161/how-to-efficiently-junit-test-eclipse-rcp-plugins) to use the JUnit Plug-in Test run configuration. With experimentation I found that I could get all the unit tests but one to run successfully by manually selecting the plugins, selecting everything, and checking "Include required Plug-ins automatically while launching".  The only test that failed was AppendLibraryContentTest because Mockito wasn't doing what was expected.
+
+11/1/2022
+
+Turns out AppendLibraryContentTest could be fixed by stubbing reportDE.getRoot().  All the unit tests now work when run as JUnit Plug-In Tests in eclipse.
