@@ -15,3 +15,7 @@ I created a separate plugin for the unit tests and added as many dependencies as
 11/1/2022
 
 Turns out AppendLibraryContentTest could be fixed by stubbing reportDE.getRoot().  All the unit tests now work when run as JUnit Plug-In Tests in eclipse.
+
+11/13/2022
+
+Successfully building birt.functions.lib with maven.  All test except SetChartPaletteTest.testExecute1 successfully work with maven.  That test because of a null pointer exception deep inside HTML rendering.  Debugging as described in [this maven surefire page](https://maven.apache.org/surefire/maven-surefire-plugin/examples/debugging.html) does not work.  Method one, for forked tests, does not pause.  Method two, for non-forked tests, pauses but no breakpoints work.  Still trying to solve this.
