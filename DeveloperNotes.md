@@ -19,12 +19,3 @@ Turns out AppendLibraryContentTest could be fixed by stubbing reportDE.getRoot()
 11/13/2022
 
 Successfully building birt.functions.lib with maven.  All test except SetChartPaletteTest.testExecute1 successfully work with maven.  That test fails because of a null pointer exception deep inside HTML rendering.  Debugging as described in [this maven surefire page](https://maven.apache.org/surefire/maven-surefire-plugin/examples/debugging.html) does not work.  Method one, for forked tests, does not pause.  Method two, for non-forked tests, pauses but no breakpoints work.  Still trying to solve this.
-
-11/15/2022
-
-birt-controls-lib now builds with maven.
-
-11/16/2022
-
-birt-controls-lib unit tests now work with maven in separate plugin: birt.controls.lib.tests.
-
