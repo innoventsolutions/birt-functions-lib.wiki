@@ -4,8 +4,8 @@ There are two types of extensions in this project, Aggregates and Script Functio
 <tr>
 <td width='50%' valign='top'>
 <h2>Aggregates</h2>
-Aggregate functions are performed across a collection of rows.<br>
-Aggregate extensions show up in the Aggregate Builder and behave like the built-in BIRT Aggregates (e.g. Count, Sum...)<br>
+Aggregate functions are performed across a collection of rows.
+Aggregate extensions show up in the Aggregate Builder and behave like the built-in BIRT Aggregates (e.g. Count, Sum...)
 Custom aggregates support all of the grouping and filtering options that the standard aggregates support.<br>
 <ul><li><h4>ConcatenateUnique</h4></li></ul>
 <ul><li><h4>CountUnique</h4></li></ul>
