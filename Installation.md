@@ -5,7 +5,7 @@ you to pick and choose and only grab the plugins that you want.
 
 If you are familiar with using the Eclipse Update manager, then all you will need is the update URLs.
 
-For BIRT 2.5.1 and later the update URL is.  Full update instructions at [Install 2.5.1](https://github.com/innoventsolutions/innoventsolutions.github.io/wiki/install_251)
+For BIRT 2.5.1 and later the update URL is.  Full update instructions at [Install 2.5.1](https://github.com/innoventsolutions/innoventsolutions.github.io/wiki/Install-2.5.1-and-later)
 ```
  http://innoventsolutions.github.io/2.5.2
 ```
